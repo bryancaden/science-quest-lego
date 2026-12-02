@@ -1,0 +1,6 @@
+{
+  "name": "Stickman Brothers: Science Quest HK P4",
+  "description": "An interactive HTML5 science learning RPG adventure game for Hong Kong Primary 4 school children starring Bryan and Caden, covering the full 4A curriculum with story scenes, hands-on mini-tasks, 15-question quiz battles per zone, and a Dr. Chaos boss fight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
